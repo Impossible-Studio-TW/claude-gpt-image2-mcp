@@ -1,6 +1,6 @@
 {
   "name": "gpt-image2-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Generate and edit images in Claude using OpenAI's gpt-image-2 (or gpt-image-1 fallback). Two tools: gpt_image_generate (text-to-image) and gpt_image_edit (multi-reference edit/transform). Auto-resizes oversize inputs.",
   "author": {
     "name": "Icy / Impossible Studio TW"

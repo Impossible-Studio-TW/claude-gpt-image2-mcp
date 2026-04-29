@@ -25,7 +25,7 @@ load_dotenv(PLUGIN_DIR / ".env")
 mcp = FastMCP("gpt-image2")
 
 # Default save location — user's workspace AI image folder.
-DEFAULT_SAVE_DIR = Path.home() / "Desktop" / "小樹與我" / "小樹做的東西" / "AI 生圖"
+DEFAULT_SAVE_DIR = Path.home() / "Pictures" / "gpt-image2"
 DEFAULT_SAVE_DIR.mkdir(parents=True, exist_ok=True)
 
 DEFAULT_MODEL = "gpt-image-2"
@@ -122,7 +122,7 @@ def gpt_image_generate(
                  - high ≈ $0.165/img (best detail/text fidelity)
                  - auto = let model pick based on prompt complexity
         save_to: Optional absolute path to save the PNG. If None, saves to
-                 ~/Desktop/小樹與我/小樹做的東西/AI 生圖/gpt-image2_<timestamp>.png
+                 ~/Pictures/gpt-image2/gpt-image2_<timestamp>.png
         model: OpenAI image model name. Default "gpt-image-2" (best quality,
                great text rendering, requires org verification). Fallback:
                "gpt-image-1" (older but no org verification needed). Could

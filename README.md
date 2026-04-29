@@ -66,7 +66,7 @@ For users not on Cowork:
 
 `OPENAI_API_KEY` is read from a `.env` file inside the plugin directory — more reliable than shell env on macOS, since GUI apps don't inherit shell config. The `.env` file is in `.gitignore`; never commit it.
 
-Default save folder is the user's `~/Desktop/小樹與我/小樹做的東西/AI 生圖/`. Override per call with `save_to=<absolute path>`, or edit `DEFAULT_SAVE_DIR` in `server.py`.
+Default save folder is the user's `~/Pictures/gpt-image2/`. Override per call with `save_to=<absolute path>`, or edit `DEFAULT_SAVE_DIR` in `server.py`.
 
 Prerequisites:
 
