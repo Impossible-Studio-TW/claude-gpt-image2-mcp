@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gpt-image2": {
+      "command": "bash",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/run.sh"]
+    }
+  }
+}

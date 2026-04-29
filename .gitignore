@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Secrets
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Drafts (kept locally only)
+README_DRAFT_EN.md
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# OS / misc
+*.log
+*.tmp
